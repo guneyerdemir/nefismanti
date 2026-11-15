@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nefismanti.guneyerdemir.com/sitemap.xml
-
+Sitemap: https://nefisnurmanti.com/sitemap.xml

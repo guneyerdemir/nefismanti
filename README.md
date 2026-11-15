@@ -1,8 +1,8 @@
-# Nefis Mantı — Modern E-Ticaret ve Kurumsal Web Sitesi
+# Nefis Nur Mantı — Modern E-Ticaret ve Kurumsal Web Sitesi
 
 Geleneksel Türk mantı lezzetini modern gıda teknolojisi, -18°C soğuk zincir teslimatı ve WhatsApp sipariş altyapısıyla buluşturan, hafif ve yüksek performanslı e-ticaret platformu.
 
-🌐 **Canlı Subdomain:** [https://nefismanti.guneyerdemir.com](https://nefismanti.guneyerdemir.com)  
+🌐 **Canlı Domain:** [https://nefisnurmanti.com](https://nefisnurmanti.com)  
 📱 **WhatsApp & Çağrı Hattı:** 0507 365 39 37  
 📍 **Üretim & Merkez:** Güney Mh. 1140 Sok. no:36 Konak, İzmir
 
