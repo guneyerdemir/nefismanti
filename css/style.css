@@ -21,6 +21,14 @@
   
   --lime: #d8ec7d;
   --lime-dark: #556b2f;
+
+  /* Yılbaşı Teması Altın & Çam Yeşili Vurguları */
+  --gold: #e2be6d;
+  --gold-bright: #f4d896;
+  --gold-soft: rgba(226, 190, 109, 0.16);
+  --gold-border: rgba(226, 190, 109, 0.34);
+  --pine-night: #0f2419;
+  --festive-crimson: #b82d25;
   
   --cream: #faf8f4;
   --cream-card: #ffffff;
@@ -1940,6 +1948,679 @@ footer {
   }
   .hero-content h1 {
     font-size: 38px;
+  }
+}
+
+/* ==========================================================================
+   YILBAŞI TEMASI — YEŞİL ZEMİN & KONSEPT STİLLERİ (2027)
+   ========================================================================== */
+.festive-green-surface {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--green-deep);
+  background-image:
+    radial-gradient(circle at 12% 20%, rgba(226, 190, 109, 0.16) 0%, transparent 38%),
+    radial-gradient(circle at 88% 78%, rgba(184, 45, 37, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 52% 0%, rgba(244, 216, 150, 0.1) 0%, transparent 45%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='%23f4d896' fill-opacity='0.14'%3E%3Ccircle cx='18' cy='24' r='1.3'/%3E%3Ccircle cx='96' cy='18' r='1.8'/%3E%3Ccircle cx='142' cy='58' r='1.1'/%3E%3Ccircle cx='44' cy='92' r='1.6'/%3E%3Ccircle cx='124' cy='132' r='1.4'/%3E%3Cpath d='M78 72 L79.5 76 L83.5 77.5 L79.5 79 L78 83 L76.5 79 L72.5 77.5 L76.5 76 Z' fill-opacity='0.22'/%3E%3Cpath d='M24 138 L25 141 L28 142 L25 143 L24 146 L23 143 L20 142 L23 141 Z' fill-opacity='0.18'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(155deg, #10261b 0%, #173726 50%, #0f2419 100%);
+}
+
+/* Üst Duyuru Çubuğu — Yılbaşı */
+.festive-topline {
+  background:
+    radial-gradient(circle at 20% 50%, rgba(226, 190, 109, 0.2), transparent 40%),
+    radial-gradient(circle at 80% 50%, rgba(184, 45, 37, 0.2), transparent 40%),
+    linear-gradient(90deg, #0f2419 0%, #193a28 50%, #0f2419 100%);
+  border-bottom: 1px solid var(--gold-border);
+  color: #f4efe2;
+}
+.festive-topline .topline-dot {
+  background-color: var(--gold-bright);
+  box-shadow: 0 0 10px rgba(244, 216, 150, 0.85);
+}
+.festive-topline .topline-link:hover {
+  color: var(--gold-bright);
+}
+
+/* Header — Yılbaşı Konsept Zemini & Yeni Logo */
+.site-header.festive-header-bg {
+  background-color: #5b0d12;
+  background-image:
+    linear-gradient(180deg, rgba(56, 7, 11, 0.56) 0%, rgba(40, 5, 8, 0.72) 100%),
+    url('../assets/images/header-yilbasi-bg.webp');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  backdrop-filter: none;
+  border-bottom: 1.5px solid rgba(244, 216, 150, 0.58);
+  box-shadow: 0 8px 28px rgba(38, 6, 8, 0.28);
+}
+.site-header.festive-header-bg .navbar {
+  height: 92px;
+  gap: 16px;
+}
+.site-header.festive-header-bg .brand {
+  color: #fffdf8;
+  font-size: 20px;
+  line-height: 1.15;
+  gap: 10px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.62);
+}
+.site-header.festive-header-bg .brand-sub {
+  color: var(--gold-bright);
+  margin-top: 2px;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
+}
+.brand-logo-header {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.58)) drop-shadow(0 0 12px rgba(244, 216, 150, 0.34));
+}
+.brand-logo-mobile {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+  filter: drop-shadow(0 3px 8px rgba(22, 51, 36, 0.25));
+}
+@media (prefers-reduced-motion: no-preference) {
+  .brand-logo-header {
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .brand:hover .brand-logo-header {
+    transform: scale(1.06);
+  }
+}
+.site-header.festive-header-bg .navlinks {
+  color: rgba(255, 250, 240, 0.95);
+  gap: 20px;
+  font-size: 13.5px;
+}
+.site-header.festive-header-bg .navlinks a {
+  white-space: nowrap;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.68);
+}
+.site-header.festive-header-bg .navlinks a::after {
+  background-color: var(--gold-bright);
+}
+.site-header.festive-header-bg .navlinks a:hover {
+  color: var(--gold-bright);
+}
+.site-header.festive-header-bg .nav-actions {
+  gap: 10px;
+  flex-shrink: 0;
+}
+.site-header.festive-header-bg .nav-cart-btn {
+  background-color: rgba(255, 252, 246, 0.96);
+  border-color: rgba(244, 216, 150, 0.7);
+  color: var(--green-deep);
+  padding: 10px 14px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+.site-header.festive-header-bg .nav-cart-btn:hover {
+  background-color: #ffffff;
+  border-color: var(--gold-bright);
+  color: var(--festive-crimson);
+}
+.site-header.festive-header-bg .nav-actions .btn-whatsapp {
+  padding: 11px 16px;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+.site-header.festive-header-bg .menu-toggle {
+  color: #fffdf8;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(244, 216, 150, 0.5);
+  border-radius: var(--radius-sm);
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  flex-shrink: 0;
+  place-items: center;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+@media (max-width: 1120px) {
+  .site-header.festive-header-bg .navlinks {
+    gap: 14px;
+    font-size: 13px;
+  }
+  .site-header.festive-header-bg .nav-actions .btn-whatsapp {
+    display: none;
+  }
+}
+@media (max-width: 860px) {
+  .site-header.festive-header-bg .menu-toggle {
+    display: grid;
+  }
+  .site-header.festive-header-bg .navbar {
+    height: 80px;
+  }
+  .site-header.festive-header-bg .brand {
+    font-size: 18px;
+  }
+  .brand-logo-header {
+    width: 48px;
+    height: 48px;
+  }
+}
+@media (max-width: 480px) {
+  .site-header.festive-header-bg .brand {
+    font-size: 16px;
+    gap: 8px;
+  }
+  .site-header.festive-header-bg .brand-sub {
+    font-size: 9px;
+  }
+  .site-header.festive-header-bg .nav-cart-btn {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
+
+/* Header Altı Yılbaşı Slogan Bandı */
+.festive-slogan-bar {
+  padding: 15px 0;
+  border-bottom: 1.5px solid var(--gold-border);
+  box-shadow: 0 6px 20px rgba(15, 36, 25, 0.16);
+}
+.festive-slogan-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+}
+.slogan-ornament {
+  color: var(--gold-bright);
+  font-size: 14px;
+  flex-shrink: 0;
+  text-shadow: 0 0 10px rgba(244, 216, 150, 0.65);
+}
+.festive-slogan-text {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  line-height: 1.3;
+}
+.slogan-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(18px, 2.2vw, 24px);
+  font-weight: 500;
+  color: #fff9ec;
+  letter-spacing: 0.01em;
+}
+.slogan-sep {
+  color: var(--gold);
+  font-size: 20px;
+  font-weight: 700;
+}
+.slogan-brand {
+  font-family: var(--font-heading);
+  font-size: clamp(17px, 2vw, 22px);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--gold-bright);
+  text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+@media (max-width: 600px) {
+  .festive-slogan-bar {
+    padding: 13px 0;
+  }
+  .festive-slogan-inner {
+    gap: 10px;
+  }
+  .slogan-sep {
+    display: none;
+  }
+  .festive-slogan-text {
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+  }
+}
+
+/* Hero — Yılbaşı Konsepti */
+.hero-festive::before {
+  background: radial-gradient(circle, rgba(226, 190, 109, 0.26) 0%, rgba(184, 45, 37, 0.08) 42%, rgba(250, 248, 244, 0) 72%);
+  width: 640px;
+  height: 640px;
+}
+.eyebrow-festive {
+  color: var(--festive-crimson);
+  background: linear-gradient(90deg, rgba(226, 190, 109, 0.2), rgba(184, 45, 37, 0.1));
+  padding: 7px 14px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(226, 190, 109, 0.55);
+}
+.eyebrow-festive::before {
+  display: none;
+}
+
+.hero-visual-festive {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.hero-frame-festive {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 1 / 1;
+  border-radius: 26px;
+  border: 3px solid rgba(226, 190, 109, 0.72);
+  box-shadow:
+    0 24px 54px rgba(15, 36, 25, 0.24),
+    0 0 0 7px rgba(255, 255, 255, 0.92),
+    0 0 36px rgba(226, 190, 109, 0.22);
+  background-color: #13281d;
+}
+.hero-frame-festive img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.hero-frame-festive:hover img {
+  transform: none;
+}
+.hero-frame-festive:hover {
+  border-color: rgba(244, 216, 150, 0.95);
+  box-shadow:
+    0 28px 60px rgba(15, 36, 25, 0.28),
+    0 0 0 7px rgba(255, 255, 255, 0.96),
+    0 0 44px rgba(226, 190, 109, 0.34);
+}
+
+.hero-badges-strip {
+  width: 100%;
+  max-width: 520px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.hero-strip-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+.hero-strip-badge.badge-pine {
+  background: linear-gradient(135deg, #132b1e 0%, #1d402d 100%);
+  color: #ffffff;
+  border: 1px solid var(--gold-border);
+}
+.hero-strip-badge.badge-pine .badge-circle {
+  background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+  color: var(--pine-night);
+  flex-shrink: 0;
+}
+.hero-strip-badge.badge-pine strong {
+  display: block;
+  font-size: 13px;
+  color: var(--gold-bright);
+  line-height: 1.2;
+}
+.hero-strip-badge.badge-pine small {
+  display: block;
+  font-size: 11px;
+  color: #d6e2d4;
+}
+.hero-strip-badge.badge-snow {
+  background: #ffffff;
+  border: 1px solid rgba(226, 190, 109, 0.45);
+}
+.hero-strip-badge.badge-snow b {
+  display: block;
+  font-size: 13px;
+  color: var(--ink);
+  line-height: 1.2;
+}
+.hero-strip-badge.badge-snow small {
+  display: block;
+  font-size: 11px;
+}
+
+/* Yeşil Zemin Güven & Yılbaşı Karşılama Bandı */
+.trust-band.festive-green-surface {
+  border-top: 1px solid var(--gold-border);
+  border-bottom: 1px solid var(--gold-border);
+  padding: 28px 0;
+  color: #ffffff;
+}
+.festive-ribbon-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 32px;
+}
+.festive-ribbon-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-right: 28px;
+  border-right: 1px solid rgba(226, 190, 109, 0.25);
+}
+.trust-logo-img {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.42)) drop-shadow(0 0 14px rgba(226, 190, 109, 0.26));
+}
+.festive-pill-year {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--gold-bright);
+  margin-bottom: 4px;
+}
+.festive-ribbon-brand strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 1.3;
+  max-width: 170px;
+}
+.trust-band.festive-green-surface .trust-icon-box {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(226, 190, 109, 0.3);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+.trust-band.festive-green-surface .trust-band-item strong {
+  color: #ffffff;
+}
+.trust-band.festive-green-surface .trust-band-item span {
+  color: #c8d8c7;
+}
+
+/* Yeşil Zemin Hikâye & Yılbaşı Logo Vitrini */
+.section-story.festive-green-surface {
+  border-top: 1px solid var(--gold-border);
+  border-bottom: 1px solid var(--gold-border);
+}
+.section-story.festive-green-surface::before {
+  border-color: rgba(226, 190, 109, 0.12);
+  box-shadow: 0 0 0 60px rgba(226, 190, 109, 0.03), 0 0 0 120px rgba(255, 255, 255, 0.02);
+}
+.section-story.festive-green-surface .eyebrow.eyebrow-light {
+  color: var(--gold-bright);
+}
+.section-story.festive-green-surface .eyebrow.eyebrow-light::before {
+  background-color: var(--gold-bright);
+}
+.section-story.festive-green-surface .story-quote {
+  color: var(--gold-bright);
+  border-left-color: var(--gold);
+}
+
+.festive-ornaments {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+.festive-bokeh {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+}
+.festive-bokeh.bokeh-1 {
+  width: 220px;
+  height: 220px;
+  top: -60px;
+  left: 38%;
+  background: radial-gradient(circle, rgba(244, 216, 150, 0.16) 0%, transparent 70%);
+}
+.festive-bokeh.bokeh-2 {
+  width: 280px;
+  height: 280px;
+  bottom: -90px;
+  left: -60px;
+  background: radial-gradient(circle, rgba(226, 190, 109, 0.14) 0%, transparent 70%);
+}
+.festive-bokeh.bokeh-3 {
+  width: 240px;
+  height: 240px;
+  top: 22%;
+  right: -60px;
+  background: radial-gradient(circle, rgba(184, 45, 37, 0.16) 0%, transparent 70%);
+}
+.festive-corner-branch {
+  position: absolute;
+  width: 210px;
+  height: auto;
+  opacity: 0.85;
+}
+.festive-corner-branch.branch-tl {
+  top: 0;
+  left: 0;
+}
+.festive-corner-branch.branch-br {
+  bottom: 0;
+  right: 0;
+}
+
+.story-showcase-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.festive-logo-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 26px 28px;
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at 20% 50%, rgba(226, 190, 109, 0.18) 0%, transparent 55%),
+    rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(226, 190, 109, 0.36);
+  box-shadow: 0 18px 40px rgba(8, 20, 13, 0.35), inset 0 1px 0 rgba(244, 216, 150, 0.18);
+}
+.festive-logo-glow-wrap {
+  position: relative;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+.festive-logo-glow-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(244, 216, 150, 0.28) 0%, transparent 68%);
+  pointer-events: none;
+}
+.festive-logo-img {
+  position: relative;
+  width: 164px;
+  height: 164px;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.45));
+}
+@media (prefers-reduced-motion: no-preference) {
+  .festive-logo-img,
+  .footer-logo-img,
+  .trust-logo-img {
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .festive-logo-card:hover .festive-logo-img,
+  .footer-brand-lockup:hover .footer-logo-img,
+  .festive-ribbon-brand:hover .trust-logo-img {
+    transform: scale(1.04);
+  }
+}
+
+.festive-year-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--gold-bright);
+  background: rgba(226, 190, 109, 0.12);
+  border: 1px solid rgba(226, 190, 109, 0.32);
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  margin-bottom: 10px;
+}
+.festive-logo-caption h3 {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 26px;
+  color: #ffffff;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+.festive-logo-caption p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d4e0d2;
+}
+
+.section-story.festive-green-surface .metric-box {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(226, 190, 109, 0.24);
+}
+.section-story.festive-green-surface .metric-box strong {
+  color: var(--gold-bright);
+}
+
+/* Yılbaşı Konseptli Footer (Header ile Uyumlu Kırmızı Yılbaşı Zemini + Yeni Logo) */
+footer.festive-footer {
+  background-color: #42080c;
+  background-image:
+    linear-gradient(180deg, rgba(48, 6, 10, 0.72) 0%, rgba(30, 4, 7, 0.85) 100%),
+    url('../assets/images/footer-yilbasi-bg.webp');
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  border-top: 2px solid rgba(244, 216, 150, 0.58);
+  box-shadow: inset 0 12px 32px rgba(24, 3, 5, 0.35);
+}
+footer.festive-footer .footer-top {
+  border-bottom-color: rgba(244, 216, 150, 0.24);
+}
+footer.festive-footer .footer-brand .brand {
+  color: #fffdf8;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+footer.festive-footer .footer-desc {
+  color: rgba(255, 245, 232, 0.88);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+}
+footer.festive-footer .footer-col h4 {
+  color: var(--gold-bright);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+}
+footer.festive-footer .footer-col a {
+  color: rgba(255, 248, 238, 0.9);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+}
+footer.festive-footer .footer-bottom {
+  color: rgba(255, 238, 218, 0.8);
+}
+.footer-brand-lockup {
+  gap: 16px;
+}
+.footer-logo-img {
+  width: 92px;
+  height: 92px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 18px rgba(244, 216, 150, 0.3));
+}
+.brand-sub-gold {
+  color: var(--gold-bright);
+  letter-spacing: 0.12em;
+}
+footer.festive-footer .footer-col a:hover {
+  color: var(--gold-bright);
+}
+.footer-holiday-wish {
+  color: var(--gold-bright);
+}
+.footer-holiday-wish b {
+  color: #ffffff;
+}
+
+/* Yılbaşı Responsive Uyarlamaları */
+@media (max-width: 1024px) {
+  .festive-ribbon-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .festive-ribbon-brand {
+    padding-right: 0;
+    padding-bottom: 18px;
+    border-right: none;
+    border-bottom: 1px solid rgba(226, 190, 109, 0.22);
+    justify-content: center;
+  }
+  .festive-ribbon-brand strong {
+    max-width: none;
+  }
+}
+
+@media (max-width: 860px) {
+  .hero-visual-festive {
+    height: auto;
+  }
+  .hero-frame-festive {
+    max-width: 460px;
+  }
+  .hero-badges-strip {
+    max-width: 460px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-visual-festive {
+    height: auto;
+  }
+  .hero-badges-strip {
+    grid-template-columns: 1fr;
+  }
+  .festive-logo-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 20px;
+  }
+  .festive-logo-img {
+    width: 148px;
+    height: 148px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+  .festive-corner-branch {
+    width: 130px;
+    opacity: 0.55;
   }
 }
 

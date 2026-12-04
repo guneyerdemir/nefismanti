@@ -1,6 +1,10 @@
 # Legacy ve arsiv dosyalari
 nefismanti-site/
 
+# Ham kaynak gorseller (sadece optimize edilmis assets/images/ yayinlanir)
+assets/*.jpg
+assets/*.jpeg
+
 # Test ve gecici dosyalar
 test_live.py
 *.tif
