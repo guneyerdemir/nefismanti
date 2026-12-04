@@ -44,7 +44,8 @@ missing_assets = []
 for asset in all_assets:
     if asset.startswith("http"):
         continue
-    full_p = os.path.join(root_dir, asset.replace("/", "\\"))
+    clean_asset = asset.split("?")[0]
+    full_p = os.path.join(root_dir, clean_asset.replace("/", "\\"))
     if not os.path.exists(full_p):
         missing_assets.append((asset, full_p))
 
